@@ -11,13 +11,13 @@ select * from dual;
 
 insert all
  into foglalas (szoba_id, vendeg_nev, mettol, meddig)
- values (108, 'S·ndor Peti', trunc(sysdate), trunc(sysdate) + 3)
+ values (108, 'S√°ndor Peti', trunc(sysdate), trunc(sysdate) + 3)
  into foglalas (szoba_id, vendeg_nev, mettol, meddig, statusz)
- values (109, 'Kov·cs BÈla', TRUNC(SYSDATE) - 10, TRUNC(SYSDATE) - 7, 'LEZART')
+ values (109, 'Kov√°cs B√©la', TRUNC(SYSDATE) - 10, TRUNC(SYSDATE) - 7, 'LEZART')
  into foglalas (szoba_id, vendeg_nev, mettol, meddig)
- values (110, 'S·ndor Beti', trunc(sysdate) + 4, trunc(sysdate) + 5)
+ values (110, 'S√°ndor Beti', trunc(sysdate) + 4, trunc(sysdate) + 5)
  into foglalas (szoba_id, vendeg_nev, mettol, meddig)
- values (111, 'S·ndor Leti', ADD_MONTHS(TRUNC(SYSDATE), 1), ADD_MONTHS(TRUNC(SYSDATE), 1) + 4)
+ values (111, 'S√°ndor Leti', ADD_MONTHS(TRUNC(SYSDATE), 1), ADD_MONTHS(TRUNC(SYSDATE), 1) + 4)
 select * from dual;
 
 

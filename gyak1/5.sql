@@ -41,7 +41,7 @@ create or replace package body PKG_HOTEL_KEZELO as
 
  exception
   when no_data_found then
-    DBMS_OUTPUT.put_line('Hiba: A megadott szoba nem lÈtezik! (ID: ' || p_szoba_id || ', Kivant uj ar: ' || p_uj_ar || ')');
+    DBMS_OUTPUT.put_line('Hiba: A megadott szoba nem l√©tezik! (ID: ' || p_szoba_id || ', Kivant uj ar: ' || p_uj_ar || ')');
     raise e_szoba_nem_talalhato;
   end ar_modositas;
   
@@ -72,7 +72,7 @@ create or replace package body PKG_HOTEL_KEZELO as
      if v_cur%ISOPEN then
        close v_cur;
      end if;
-     dbms_output.put_line('V·ratlan hiba a keresÈs sor·n: ' || SQLERRM);
+     dbms_output.put_line('V√°ratlan hiba a keres√©s sor√°n: ' || SQLERRM);
      raise;
  end keres_szabad_szobak;
 
